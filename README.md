@@ -22,7 +22,7 @@ FinalShell：[点击下载>>](https://kjfx.lanzoui.com/iqm6Uosbzha)
     sysctl -p
 
 ### 5、科学上网软件下载：
-Windows（v2rayN）：[点击下载>>](https://github.com/2dust/v2rayN/releases/latest/download/v2rayN-windows-64.zip)
-MAC（v2rayN）：[点击下载>>](https://github.com/2dust/v2rayN/releases/latest)
-Android（v2rayNG）：[点击下载>>](https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_arm64-v8a.apk)
+Windows（v2rayN）：[点击下载>>](https://github.com/2dust/v2rayN/releases/latest/download/v2rayN-windows-64.zip)<br>
+MAC（v2rayN）：[点击下载>>](https://github.com/2dust/v2rayN/releases/latest)<br>
+Android（v2rayNG）：[点击下载>>](https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_arm64-v8a.apk)<br>
 IOS（shadowrocket）：https://github.com/ttcn/AppleID
